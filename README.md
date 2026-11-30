@@ -8,14 +8,6 @@ An ESP32-based smart spoon stabilization prototype that minimizes hand tremors u
 
 ---
 
-## Project Preview
-
-<p align="center">
-  <img src="Images/Parkinson_spoon_ai.png width="700"">
-</p>
-
----
-
 ## Overview
 
 This project demonstrates a low-cost assistive technology prototype capable of stabilizing a spoon against unwanted hand movements.
@@ -114,8 +106,7 @@ Parkinsons_spoon/
 │
 └── Images/
     ├── img_1.jpg
-    ├── img_2.jpg
-    └── Parkinson_spoon_ai.png
+    └── img_2.jpg
 ```
 
 ---
@@ -124,17 +115,13 @@ Parkinsons_spoon/
 
 ### Hardware Prototype
 
-<p align="center">
-<img src="Images/img_1.jpg" width="650">
-</p>
+![Spoon stabilizer hardware prototype](Images/img_1.jpg)
 
 ---
 
 ### Working Prototype
 
-<p align="center">
-<img src="Images/img_2.jpg" width="650">
-</p>
+![Spoon stabilizer working prototype](Images/img_2.jpg)
 
 ---
 
